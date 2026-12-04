@@ -1,0 +1,9 @@
+pytest>=7.0,<8
+# Optional – install for PCAP support
+# scapy==2.5.0
+# dpkt==1.9.8
+# Optional – install for correct eTLD+1 (strongly recommended — fixes D-01)
+# tldextract==5.1.1
+# Optional – install for improved periodicity analysis
+# numpy>=1.24,<2
+# scipy>=1.10,<2

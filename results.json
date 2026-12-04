@@ -1,0 +1,381 @@
+[
+  {
+    "src_ip": "10.2.96.204",
+    "risk_score": 40.18,
+    "severity": "Medium",
+    "dns_score": 0.0,
+    "beacon_score": 89.28,
+    "domains": [],
+    "reasons": [
+      "Beaconing: Flow 10.2.96.204 \u2192 185.220.101.47:443 scored 89/100 (60 events, mean IAT 59.9s, IAT CoV 0.026).",
+      "  \u2192 Low IAT coefficient of variation (0.026 < 0.3) \u2014 highly periodic connections (mean interval 59.9s)",
+      "  \u2192 Consistent payload size (size CoV 0.043 < 0.2) \u2014 fixed-size heartbeat pattern (mean 139 bytes)",
+      "  \u2192 Short check-in interval (59.9s) with low jitter"
+    ],
+    "dns_findings": [],
+    "beacon_findings": [
+      {
+        "src_ip": "10.2.96.204",
+        "dst_ip": "185.220.101.47",
+        "dst_port": 443,
+        "event_count": 60,
+        "mean_iat": 59.941,
+        "stddev_iat": 1.54,
+        "iat_cov": 0.0257,
+        "mean_size": 139.13,
+        "stddev_size": 5.98,
+        "size_cov": 0.043,
+        "indicators": [
+          "Low IAT coefficient of variation (0.026 < 0.3) \u2014 highly periodic connections (mean interval 59.9s)",
+          "Consistent payload size (size CoV 0.043 < 0.2) \u2014 fixed-size heartbeat pattern (mean 139 bytes)",
+          "Short check-in interval (59.9s) with low jitter"
+        ],
+        "beacon_score": 89.28
+      }
+    ]
+  },
+  {
+    "src_ip": "10.1.140.122",
+    "risk_score": 39.39,
+    "severity": "Medium",
+    "dns_score": 71.62,
+    "beacon_score": 0.0,
+    "domains": [
+      "evil-c2.net"
+    ],
+    "reasons": [
+      "DNS: Domain 'evil-c2.net' scored 72/100 on tunneling indicators (80 queries, 80 unique subdomains).",
+      "  \u2192 Long subdomain labels (mean 32.3 chars > 20)",
+      "  \u2192 Base32-like character ratio (1.00 > 0.6)",
+      "  \u2192 Base64-like character ratio (1.00 > 0.7)",
+      "  \u2192 High unique subdomain count (80 > 50)",
+      "  \u2192 Suspicious query type ratio (100% TXT/NULL/MX/ANY)"
+    ],
+    "dns_findings": [
+      {
+        "domain": "evil-c2.net",
+        "src_ip": "10.1.140.122",
+        "query_count": 80,
+        "unique_subdomain_count": 80,
+        "mean_entropy": 3.395,
+        "max_entropy": 4.864,
+        "mean_label_length": 32.32,
+        "digit_ratio": 0.093,
+        "base32_ratio": 1.0,
+        "base64_ratio": 1.0,
+        "suspicious_qtype_ratio": 1.0,
+        "indicators": [
+          "Long subdomain labels (mean 32.3 chars > 20)",
+          "Base32-like character ratio (1.00 > 0.6)",
+          "Base64-like character ratio (1.00 > 0.7)",
+          "High unique subdomain count (80 > 50)",
+          "Suspicious query type ratio (100% TXT/NULL/MX/ANY)"
+        ],
+        "dns_score": 71.62
+      }
+    ],
+    "beacon_findings": []
+  },
+  {
+    "src_ip": "192.168.182.162",
+    "risk_score": 18.34,
+    "severity": "Low",
+    "dns_score": 33.35,
+    "beacon_score": 0.0,
+    "domains": [
+      "microsoft.com"
+    ],
+    "reasons": [
+      "DNS: Domain 'microsoft.com' scored 33/100 on tunneling indicators (41 queries, 1 unique subdomains).",
+      "  \u2192 Base32-like character ratio (1.00 > 0.6)",
+      "  \u2192 Base64-like character ratio (1.00 > 0.7)",
+      "  \u2192 Suspicious query type ratio (37% TXT/NULL/MX/ANY)"
+    ],
+    "dns_findings": [
+      {
+        "domain": "microsoft.com",
+        "src_ip": "192.168.182.162",
+        "query_count": 41,
+        "unique_subdomain_count": 1,
+        "mean_entropy": 2.807,
+        "max_entropy": 2.807,
+        "mean_label_length": 7.0,
+        "digit_ratio": 0.0,
+        "base32_ratio": 1.0,
+        "base64_ratio": 1.0,
+        "suspicious_qtype_ratio": 0.366,
+        "indicators": [
+          "Base32-like character ratio (1.00 > 0.6)",
+          "Base64-like character ratio (1.00 > 0.7)",
+          "Suspicious query type ratio (37% TXT/NULL/MX/ANY)"
+        ],
+        "dns_score": 33.35
+      }
+    ],
+    "beacon_findings": []
+  },
+  {
+    "src_ip": "192.168.24.56",
+    "risk_score": 15.4,
+    "severity": "Low",
+    "dns_score": 28.0,
+    "beacon_score": 0.0,
+    "domains": [
+      "example.com"
+    ],
+    "reasons": [
+      "DNS: Domain 'example.com' scored 28/100 on tunneling indicators (30 queries, 1 unique subdomains).",
+      "  \u2192 Base32-like character ratio (1.00 > 0.6)",
+      "  \u2192 Base64-like character ratio (1.00 > 0.7)",
+      "  \u2192 Suspicious query type ratio (37% TXT/NULL/MX/ANY)"
+    ],
+    "dns_findings": [
+      {
+        "domain": "example.com",
+        "src_ip": "192.168.24.56",
+        "query_count": 30,
+        "unique_subdomain_count": 1,
+        "mean_entropy": 2.252,
+        "max_entropy": 2.252,
+        "mean_label_length": 6.0,
+        "digit_ratio": 0.0,
+        "base32_ratio": 1.0,
+        "base64_ratio": 1.0,
+        "suspicious_qtype_ratio": 0.367,
+        "indicators": [
+          "Base32-like character ratio (1.00 > 0.6)",
+          "Base64-like character ratio (1.00 > 0.7)",
+          "Suspicious query type ratio (37% TXT/NULL/MX/ANY)"
+        ],
+        "dns_score": 28.0
+      }
+    ],
+    "beacon_findings": []
+  },
+  {
+    "src_ip": "192.168.100.68",
+    "risk_score": 14.65,
+    "severity": "Low",
+    "dns_score": 26.64,
+    "beacon_score": 0.0,
+    "domains": [
+      "digicert.com"
+    ],
+    "reasons": [
+      "DNS: Domain 'digicert.com' scored 27/100 on tunneling indicators (34 queries, 1 unique subdomains).",
+      "  \u2192 Base32-like character ratio (1.00 > 0.6)",
+      "  \u2192 Base64-like character ratio (1.00 > 0.7)",
+      "  \u2192 Suspicious query type ratio (44% TXT/NULL/MX/ANY)"
+    ],
+    "dns_findings": [
+      {
+        "domain": "digicert.com",
+        "src_ip": "192.168.100.68",
+        "query_count": 34,
+        "unique_subdomain_count": 1,
+        "mean_entropy": 2.0,
+        "max_entropy": 2.0,
+        "mean_label_length": 4.0,
+        "digit_ratio": 0.0,
+        "base32_ratio": 1.0,
+        "base64_ratio": 1.0,
+        "suspicious_qtype_ratio": 0.441,
+        "indicators": [
+          "Base32-like character ratio (1.00 > 0.6)",
+          "Base64-like character ratio (1.00 > 0.7)",
+          "Suspicious query type ratio (44% TXT/NULL/MX/ANY)"
+        ],
+        "dns_score": 26.64
+      }
+    ],
+    "beacon_findings": []
+  },
+  {
+    "src_ip": "192.168.83.126",
+    "risk_score": 13.93,
+    "severity": "Low",
+    "dns_score": 25.32,
+    "beacon_score": 0.0,
+    "domains": [
+      "cloudflare.com"
+    ],
+    "reasons": [
+      "DNS: Domain 'cloudflare.com' scored 25/100 on tunneling indicators (45 queries, 1 unique subdomains).",
+      "  \u2192 Base32-like character ratio (1.00 > 0.6)",
+      "  \u2192 Base64-like character ratio (1.00 > 0.7)",
+      "  \u2192 Suspicious query type ratio (42% TXT/NULL/MX/ANY)"
+    ],
+    "dns_findings": [
+      {
+        "domain": "cloudflare.com",
+        "src_ip": "192.168.83.126",
+        "query_count": 45,
+        "unique_subdomain_count": 1,
+        "mean_entropy": 1.585,
+        "max_entropy": 1.585,
+        "mean_label_length": 3.0,
+        "digit_ratio": 0.0,
+        "base32_ratio": 1.0,
+        "base64_ratio": 1.0,
+        "suspicious_qtype_ratio": 0.422,
+        "indicators": [
+          "Base32-like character ratio (1.00 > 0.6)",
+          "Base64-like character ratio (1.00 > 0.7)",
+          "Suspicious query type ratio (42% TXT/NULL/MX/ANY)"
+        ],
+        "dns_score": 25.32
+      }
+    ],
+    "beacon_findings": []
+  },
+  {
+    "src_ip": "192.168.235.213",
+    "risk_score": 13.44,
+    "severity": "Low",
+    "dns_score": 24.44,
+    "beacon_score": 0.0,
+    "domains": [
+      "github.com"
+    ],
+    "reasons": [
+      "DNS: Domain 'github.com' scored 24/100 on tunneling indicators (28 queries, 1 unique subdomains).",
+      "  \u2192 Base32-like character ratio (1.00 > 0.6)",
+      "  \u2192 Base64-like character ratio (1.00 > 0.7)",
+      "  \u2192 Suspicious query type ratio (39% TXT/NULL/MX/ANY)"
+    ],
+    "dns_findings": [
+      {
+        "domain": "github.com",
+        "src_ip": "192.168.235.213",
+        "query_count": 28,
+        "unique_subdomain_count": 1,
+        "mean_entropy": 1.585,
+        "max_entropy": 1.585,
+        "mean_label_length": 3.0,
+        "digit_ratio": 0.0,
+        "base32_ratio": 1.0,
+        "base64_ratio": 1.0,
+        "suspicious_qtype_ratio": 0.393,
+        "indicators": [
+          "Base32-like character ratio (1.00 > 0.6)",
+          "Base64-like character ratio (1.00 > 0.7)",
+          "Suspicious query type ratio (39% TXT/NULL/MX/ANY)"
+        ],
+        "dns_score": 24.44
+      }
+    ],
+    "beacon_findings": []
+  },
+  {
+    "src_ip": "192.168.73.121",
+    "risk_score": 13.38,
+    "severity": "Low",
+    "dns_score": 24.33,
+    "beacon_score": 0.0,
+    "domains": [
+      "googleapis.com"
+    ],
+    "reasons": [
+      "DNS: Domain 'googleapis.com' scored 24/100 on tunneling indicators (56 queries, 2 unique subdomains).",
+      "  \u2192 Base32-like character ratio (1.00 > 0.6)",
+      "  \u2192 Base64-like character ratio (1.00 > 0.7)",
+      "  \u2192 Suspicious query type ratio (34% TXT/NULL/MX/ANY)"
+    ],
+    "dns_findings": [
+      {
+        "domain": "googleapis.com",
+        "src_ip": "192.168.73.121",
+        "query_count": 56,
+        "unique_subdomain_count": 2,
+        "mean_entropy": 1.882,
+        "max_entropy": 2.322,
+        "mean_label_length": 4.46,
+        "digit_ratio": 0.0,
+        "base32_ratio": 1.0,
+        "base64_ratio": 1.0,
+        "suspicious_qtype_ratio": 0.339,
+        "indicators": [
+          "Base32-like character ratio (1.00 > 0.6)",
+          "Base64-like character ratio (1.00 > 0.7)",
+          "Suspicious query type ratio (34% TXT/NULL/MX/ANY)"
+        ],
+        "dns_score": 24.33
+      }
+    ],
+    "beacon_findings": []
+  },
+  {
+    "src_ip": "192.168.101.152",
+    "risk_score": 11.67,
+    "severity": "Low",
+    "dns_score": 21.22,
+    "beacon_score": 0.0,
+    "domains": [
+      "google.com"
+    ],
+    "reasons": [
+      "DNS: Domain 'google.com' scored 21/100 on tunneling indicators (28 queries, 1 unique subdomains).",
+      "  \u2192 Base32-like character ratio (1.00 > 0.6)",
+      "  \u2192 Base64-like character ratio (1.00 > 0.7)"
+    ],
+    "dns_findings": [
+      {
+        "domain": "google.com",
+        "src_ip": "192.168.101.152",
+        "query_count": 28,
+        "unique_subdomain_count": 1,
+        "mean_entropy": 0.0,
+        "max_entropy": -0.0,
+        "mean_label_length": 3.0,
+        "digit_ratio": 0.0,
+        "base32_ratio": 1.0,
+        "base64_ratio": 1.0,
+        "suspicious_qtype_ratio": 0.286,
+        "indicators": [
+          "Base32-like character ratio (1.00 > 0.6)",
+          "Base64-like character ratio (1.00 > 0.7)"
+        ],
+        "dns_score": 21.22
+      }
+    ],
+    "beacon_findings": []
+  },
+  {
+    "src_ip": "192.168.202.113",
+    "risk_score": 10.02,
+    "severity": "Low",
+    "dns_score": 18.22,
+    "beacon_score": 0.0,
+    "domains": [
+      "amazonaws.com"
+    ],
+    "reasons": [
+      "DNS: Domain 'amazonaws.com' scored 18/100 on tunneling indicators (38 queries, 1 unique subdomains).",
+      "  \u2192 High digit ratio in labels (0.50 > 0.3)",
+      "  \u2192 Base32-like character ratio (1.00 > 0.6)",
+      "  \u2192 Base64-like character ratio (1.00 > 0.7)"
+    ],
+    "dns_findings": [
+      {
+        "domain": "amazonaws.com",
+        "src_ip": "192.168.202.113",
+        "query_count": 38,
+        "unique_subdomain_count": 1,
+        "mean_entropy": 1.0,
+        "max_entropy": 1.0,
+        "mean_label_length": 2.0,
+        "digit_ratio": 0.5,
+        "base32_ratio": 1.0,
+        "base64_ratio": 1.0,
+        "suspicious_qtype_ratio": 0.211,
+        "indicators": [
+          "High digit ratio in labels (0.50 > 0.3)",
+          "Base32-like character ratio (1.00 > 0.6)",
+          "Base64-like character ratio (1.00 > 0.7)"
+        ],
+        "dns_score": 18.22
+      }
+    ],
+    "beacon_findings": []
+  }
+]
